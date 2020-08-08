@@ -1,3 +1,7 @@
+This repository contains Python scripts for Blender that will fix rigs ripped from Risk of Rain 2. The main usage for this is creating skins with custom models for vanilla characters.
+
+You can get scripts [here](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/tree/master/CharacterScripts)
+
 # What is fixed by script
 
 * Removing excessive bones and meshes
