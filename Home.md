@@ -24,6 +24,14 @@ Once you have launched AssetStudio you should load RoR2 folder in it and you wil
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/OpenAssetStudio.jpg?raw=true)
 
+I have used these export options in AssetStudio:
+
+![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/ExportOptions.jpg?raw=true)
+
+They can be found here:
+
+![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/Options.jpg?raw=true)
+
 Find and select assets of characters that you want:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/SelectAssets.jpg?raw=true)
