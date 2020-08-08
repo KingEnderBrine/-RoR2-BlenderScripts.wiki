@@ -18,7 +18,7 @@ You can get scripts [here](https://github.com/KingEnderBrine/-RoR2-BlenderScript
 
 # Getting characters to Blender
 ## Rip assets
-For ripping assets use [AssetStudio](https://github.com/Perfare/AssetStudio/releases/tag/v0.14.0).
+For ripping assets use [AssetStudio](https://github.com/Perfare/AssetStudio/releases/tag/v0.15.0).
 
 Once you have launched AssetStudio you should load RoR2 folder in it and you will be present with something like this:
 
