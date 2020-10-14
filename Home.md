@@ -2,6 +2,9 @@ This repository contains Python scripts for Blender that will fix rigs ripped fr
 
 You can get scripts [here](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/tree/master/CharacterScripts)
 
+# Blender version
+Scripts were written for Blender 2.8 (2.9 should also work). 
+
 # What is fixed by script
 
 * Removing excessive bones and meshes
