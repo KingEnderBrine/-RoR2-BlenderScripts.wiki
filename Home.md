@@ -27,9 +27,12 @@ Once you have launched AssetStudio you should load RoR2 folder in it and you wil
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/OpenAssetStudio.jpg?raw=true)
 
+#### AssetStudio settings
 I have used these export options in AssetStudio:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/ExportOptions.jpg?raw=true)
+
+**`All nodes cast to bones` option is necessary!!!**
 
 They can be found here:
 
