@@ -21,7 +21,7 @@ Scripts were written for Blender 2.8 (2.9 should also work).
 
 # Getting characters to Blender
 ## Rip assets
-For ripping assets use [AssetStudio](https://github.com/Perfare/AssetStudio/releases/tag/v0.15.0).
+For ripping assets use [AssetStudio](https://github.com/Perfare/AssetStudio/releases).
 
 !!! Current version of `AssetStudio` (v0.15.0) is not able to extract Huntress correctly. You can use [my version with a temporary fix](https://github.com/KingEnderBrine/AssetStudio/releases/tag/TempFix).
 
