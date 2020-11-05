@@ -23,6 +23,8 @@ Scripts were written for Blender 2.8 (2.9 should also work).
 ## Rip assets
 For ripping assets use [AssetStudio](https://github.com/Perfare/AssetStudio/releases/tag/v0.15.0).
 
+!!! Current version of `AssetStudio` (v0.15.0) is not able to extract Huntress correctly. You can use [my temporary fixed version].(https://github.com/KingEnderBrine/AssetStudio/releases/tag/TempFix)
+
 Once you have launched AssetStudio you should load RoR2 folder in it and you will be present with something like this:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/OpenAssetStudio.jpg?raw=true)
