@@ -76,7 +76,7 @@ Then you go to the `Scripting` tab and open `Fix Character.py` ([you can get scr
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/ScriptingTab.jpg?raw=true)
 
-Last step you simply press `run script` button:
+Press `new`, paste script and press `run script` button:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/RunScript.jpg?raw=true)
 
