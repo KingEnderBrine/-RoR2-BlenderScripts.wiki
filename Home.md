@@ -72,11 +72,13 @@ Now import FBX file of a character:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/ImportFBX.jpg?raw=true)
 
-Then you go to the `Scripting` tab and open `Fix Character.py` ([you can get scripts here](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/tree/master/CharacterScripts)) file for a character you selected:
+Then you go to the `Scripting` tab: 
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/ScriptingTab.jpg?raw=true)
 
-Press `new`, paste script and press `run script` button:
+Get `Fix Character.py` ([you can get scripts here](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/tree/master/CharacterScripts)) file for a character you selected.
+Now you can press `open` and select script file from disk or press `new` and paste a script text into the text editor window.
+Press `run script` button:
 
 ![](https://github.com/KingEnderBrine/-RoR2-BlenderScripts/blob/master/GuideScreenshots/RunScript.jpg?raw=true)
 
